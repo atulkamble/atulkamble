@@ -1,72 +1,44 @@
-<div align="center">
+# Atul Kamble
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:075985&height=175&section=header&text=ATUL%20KAMBLE&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=CLOUD%20ARCHITECTURE%20%7C%20DEVOPS%20%7C%20TECHNICAL%20TRAINING&descAlignY=62&descSize=14" alt="Atul Kamble — Cloud architecture, DevOps, and technical training" />
-
-### Cloud Solutions Architect · Cloud & DevOps Trainer · Microsoft Certified Trainer
-
-**Cloud platforms, infrastructure automation, containers, and CI/CD.**
-
+**Cloud Solutions Architect · Microsoft Certified Trainer · Founder & CEO of [Cloudnautic](https://cloudnautic.in)**  
 Pune, India
 
-[Portfolio](https://atulkamble.com) &nbsp;·&nbsp; [Cloudnautic](https://cloudnautic.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/atuljkamble/) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@AtulKamble)
+I design cloud infrastructure and teach teams how to automate deployments on AWS and Azure. My hands-on labs take learners from provisioning their first server to deploying containerized applications through CI/CD pipelines.
 
-</div>
+**7+ years of experience** · **5,000+ learners trained** · **100+ workshops and webinars delivered**
 
-## Profile
+[Portfolio](https://atulkamble.com) · [LinkedIn](https://www.linkedin.com/in/atuljkamble/) · [YouTube](https://www.youtube.com/@AtulKamble) · [Email](mailto:atul_kamble@icloud.com)
 
-Cloud Solutions Architect and technical trainer with 7+ years of experience across AWS, Microsoft Azure, Google Cloud, Linux, Infrastructure as Code, Kubernetes, and DevOps. Delivered 100+ workshops and webinars; trained 5,000+ learners.
+## Featured projects
 
-## Technical stack
+| Project | What you’ll build |
+| --- | --- |
+| [Deploy a web app to AKS](https://github.com/atulkamble/terraform-aks-webapp-deployment) | Provision Azure infrastructure with Terraform, store an NGINX image in Azure Container Registry, and deploy it to Kubernetes with Azure Pipelines. |
+| [CloudOps dashboard](https://github.com/atulkamble/cloudops-dashboard) | Run a Flask and MySQL task dashboard behind NGINX with Docker Compose. Explore the CloudFormation and GitHub Actions files for deployment to Amazon ECS on AWS Fargate. |
+| [Azure Data Factory pipeline](https://github.com/atulkamble/Azure-Data-Factory-DataFlow-Project) | Deploy a mapping data flow with Terraform, filter employee records, calculate salaries with a 10% bonus, and validate the three-row CSV output. |
+| [Automate AWS web servers](https://github.com/atulkamble/ansible-terraform-webservers) | Provision EC2 instances with Terraform and configure Apache and NGINX on separate host groups with Ansible. |
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
-</p>
+[Browse all repositories](https://github.com/atulkamble?tab=repositories)
 
-| Cloud | IaC and automation | Platforms and delivery |
-|---|---|---|
-| AWS · Azure · Google Cloud | Terraform · Bicep · CloudFormation · Ansible | Docker · Kubernetes · AKS · EKS · GKE · Helm |
-| EC2 · S3 · IAM · VPC · Lambda · Azure Functions · ADF · ACR | Linux · Bash · PowerShell · Python | Azure DevOps · GitHub Actions · Jenkins · CI/CD |
+## Tools I use and teach
 
-## Pinned portfolio
+| Area | Technologies |
+| --- | --- |
+| Cloud platforms | AWS, Microsoft Azure, Google Cloud |
+| Infrastructure and configuration | Terraform, Bicep, AWS CloudFormation, Ansible |
+| Containers | Docker, Kubernetes (AKS, EKS, GKE), Helm |
+| CI/CD | Azure DevOps, GitHub Actions, Jenkins |
+| Systems and scripting | Linux, Bash, PowerShell, Python |
 
-These featured repositories match the projects pinned on my GitHub profile.
+## Credentials
 
-| Project | Technical scope |
-|---|---|
-| [AKS web app deployment](https://github.com/atulkamble/terraform-aks-webapp-deployment) | Azure infrastructure with Terraform, ACR, AKS, and Azure Pipelines |
-| [CloudOps dashboard](https://github.com/atulkamble/cloudops-dashboard) | Nginx, Flask, MySQL, Docker Compose, and AWS ECS deployment templates |
-| [Azure Data Factory data flow](https://github.com/atulkamble/Azure-Data-Factory-DataFlow-Project) | Terraform-provisioned ADF pipeline and employee CSV transformation |
-| [Ansible and Terraform web servers](https://github.com/atulkamble/ansible-terraform-webservers) | Terraform-provisioned AWS web servers configured with Ansible |
-
-[Browse all public repositories](https://github.com/atulkamble?tab=repositories)
-
-## Certifications
-
-**Microsoft:** Certified Trainer (MCT) · DevOps Engineer Expert · Azure Solutions Architect Expert · Azure Administrator Associate · Azure AI Engineer Associate · GitHub Copilot Proficient badge  
-**AWS:** Certified Solutions Architect – Associate
+- **Trainer** — Microsoft Certified Trainer (MCT)
+- **Microsoft Expert** — Azure Solutions Architect Expert, DevOps Engineer Expert
+- **Microsoft Associate** — Azure Administrator Associate, Azure AI Engineer Associate
+- **Microsoft Fundamentals** — Azure (AZ-900), Azure AI (AI-900), Azure Data (DP-900), Security, Compliance, and Identity (SC-900)
+- **AWS** — AWS Certified Solutions Architect – Associate
+- **Badge** — GitHub Copilot Proficient
 
 ## Education
 
-M.Tech, Information Technology · MBA, Information Technology Management
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=atulkamble&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph for Atul Kamble" width="100%" />
-
-</div>
-
-## Contact
-
-[Website](https://atulkamble.com) · [Cloudnautic](https://cloudnautic.in) · [LinkedIn](https://www.linkedin.com/in/atuljkamble/) · [Email](mailto:atul_kamble@icloud.com)
-
+M.Tech in Information Technology · MBA in Information Technology Management
