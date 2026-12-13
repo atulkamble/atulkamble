@@ -3,24 +3,36 @@
 **Cloud Solutions Architect · Microsoft Certified Trainer · Founder & CEO of [Cloudnautic](https://cloudnautic.in)**  
 Pune, India
 
-I design cloud infrastructure and teach teams how to automate deployments on AWS and Azure. My hands-on labs take learners from provisioning their first server to deploying containerized applications through CI/CD pipelines.
+I design AWS and Azure infrastructure and teach teams how to deploy and operate applications. My labs pair each build with a way to check the result, from a passing container smoke test to an alert delivered by Alertmanager.
 
 **7+ years of experience** · **5,000+ learners trained** · **100+ workshops and webinars delivered**
 
 [Portfolio](https://atulkamble.com) · [LinkedIn](https://www.linkedin.com/in/atuljkamble/) · [YouTube](https://www.youtube.com/@AtulKamble) · [Email](mailto:atul_kamble@icloud.com)
 
-## Featured projects
+## Start here · Five Jenkins labs
 
-| Project | What you’ll build |
+[Set up your Linux build agent](https://github.com/atulkamble/jenkins-pipeline-examples), then follow the labs in order or jump to a topic.
+
+1. [Git checkout](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/01-git/README.md) — Confirm which commit Jenkins built.
+2. [Docker](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/02-git-docker/README.md) — Tag an image with the commit SHA and run a smoke test.
+3. [Java and Maven](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/03-java-maven/README.md) — Publish JUnit results and archive a runnable JAR.
+4. [SonarQube](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/04-sonarqube/README.md) — Review JaCoCo coverage and check the quality gate.
+5. [Monitoring and alerts](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/05-observability/README.md) — Check Prometheus and Grafana, then trigger an alert and verify it reaches Alertmanager.
+
+## Cloud projects
+
+| Project | What you’ll practice |
 | --- | --- |
-| [Deploy a web app to AKS](https://github.com/atulkamble/terraform-aks-webapp-deployment) | Provision Azure infrastructure with Terraform, store an NGINX image in Azure Container Registry, and deploy it to Kubernetes with Azure Pipelines. |
-| [CloudOps dashboard](https://github.com/atulkamble/cloudops-dashboard) | Run a Flask and MySQL task dashboard behind NGINX with Docker Compose. Explore the CloudFormation and GitHub Actions files for deployment to Amazon ECS on AWS Fargate. |
-| [Azure Data Factory pipeline](https://github.com/atulkamble/Azure-Data-Factory-DataFlow-Project) | Deploy a mapping data flow with Terraform, filter employee records, calculate salaries with a 10% bonus, and validate the three-row CSV output. |
-| [Automate AWS web servers](https://github.com/atulkamble/ansible-terraform-webservers) | Provision EC2 instances with Terraform and configure Apache and NGINX on separate host groups with Ansible. |
+| [Azure Kubernetes Service](https://github.com/atulkamble/terraform-aks-webapp-deployment) | Provision AKS with Terraform, push an NGINX image to Azure Container Registry, and deploy with Azure Pipelines. |
+| [Amazon EKS](https://github.com/atulkamble/github-actions-project) | Run an inventory app locally with Docker, deploy it to EKS, and explore GitHub Actions authentication with AWS OIDC. |
+| [CloudOps dashboard](https://github.com/atulkamble/cloudops-dashboard) | Run NGINX, Flask, and MySQL with Docker Compose, then explore the ECS Fargate deployment templates. |
+| [AWS web servers](https://github.com/atulkamble/ansible-terraform-webservers) | Provision EC2 instances with Terraform and configure separate Apache and NGINX host groups with Ansible. |
+| [Azure Data Factory](https://github.com/atulkamble/Azure-Data-Factory-DataFlow-Project) | Filter employee records, calculate salaries with a 10% bonus, and verify that the output CSV contains three rows. |
 
 [Browse all repositories](https://github.com/atulkamble?tab=repositories)
 
-## Tools I use and teach
+<details>
+<summary><strong>Tools I use and teach</strong></summary>
 
 | Area | Technologies |
 | --- | --- |
@@ -30,7 +42,10 @@ I design cloud infrastructure and teach teams how to automate deployments on AWS
 | CI/CD | Azure DevOps, GitHub Actions, Jenkins |
 | Systems and scripting | Linux, Bash, PowerShell, Python |
 
-## Credentials
+</details>
+
+<details>
+<summary><strong>Certifications and education</strong></summary>
 
 - **Trainer** — Microsoft Certified Trainer (MCT)
 - **Microsoft Expert** — Azure Solutions Architect Expert, DevOps Engineer Expert
@@ -39,6 +54,12 @@ I design cloud infrastructure and teach teams how to automate deployments on AWS
 - **AWS** — AWS Certified Solutions Architect – Associate
 - **Badge** — GitHub Copilot Proficient
 
-## Education
+**Education**
 
 M.Tech in Information Technology · MBA in Information Technology Management
+
+</details>
+
+## Training and consulting
+
+For cloud architecture reviews or hands-on corporate training, [email me](mailto:atul_kamble@icloud.com) with your platform, team experience, and goals.
