@@ -1,50 +1,53 @@
 # Atul Kamble
 
-**Cloud Solutions Architect · Microsoft Certified Trainer (MCT)**  
-**AWS, Azure, DevOps, Azure DevOps & RHEL Trainer**  
+**Cloud Solutions Architect | DevOps Trainer | Microsoft Certified Trainer (MCT)**  
 Founder & CEO of [Cloudnautic](https://cloudnautic.in) · Pune, India
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="42" height="42" alt="AWS" title="AWS" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/azure/azure-original.svg" width="42" height="42" alt="Microsoft Azure" title="Microsoft Azure" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/azuredevops/azuredevops-original.svg" width="42" height="42" alt="Azure DevOps" title="Azure DevOps" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/redhat/redhat-original.svg" width="42" height="42" alt="Red Hat" title="Red Hat" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/terraform/terraform-original.svg" width="42" height="42" alt="Terraform" title="Terraform" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/ansible/ansible-original.svg" width="42" height="42" alt="Ansible" title="Ansible" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/kubernetes/kubernetes-original.svg" width="42" height="42" alt="Kubernetes" title="Kubernetes" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/jenkins/jenkins-original.svg" width="42" height="42" alt="Jenkins" title="Jenkins" />
-</p>
-
-I design cloud infrastructure on AWS and Microsoft Azure. In my training labs, teams configure Red Hat Enterprise Linux (RHEL) servers, automate infrastructure, and deploy applications through CI/CD pipelines. We then verify the deployment with smoke tests, logs, metrics, and alerts.
 
 **7+ years of experience** · **5,000+ learners trained** · **100+ workshops and webinars delivered**
 
-[Portfolio](https://atulkamble.com) · [LinkedIn](https://www.linkedin.com/in/atuljkamble/) · [YouTube](https://www.youtube.com/@AtulKamble) · [Email](mailto:atul_kamble@icloud.com)
+[Portfolio](https://atulkamble.com) · [LinkedIn](https://www.linkedin.com/in/atuljkamble/) · [YouTube](https://www.youtube.com/@AtulKamble) · [atul_kamble@icloud.com](mailto:atul_kamble@icloud.com)
 
-## Architecture and training
+## Professional summary
 
-| Focus | What I teach |
-| --- | --- |
-| **AWS** | Design VPCs with public and private subnets, control access with IAM roles, and scale EC2 workloads behind an Application Load Balancer. Compare ECS on Fargate with EKS for container workloads. |
-| **Microsoft Azure** | Design virtual networks, secure access with Microsoft Entra ID and Azure RBAC, and connect applications to storage through private endpoints. Monitor workloads with Azure Monitor and KQL. |
-| **DevOps** | Provision infrastructure with Terraform, configure hosts with Ansible, and build Docker images with Jenkins or GitHub Actions. Deploy to Kubernetes with Helm and monitor services with Prometheus and Grafana. |
-| **Azure DevOps** | Plan work in Azure Boards, review changes in Azure Repos, and build multistage YAML pipelines with agents, templates, and approvals. Publish packages to Azure Artifacts and deploy to AKS. |
-| **Red Hat Enterprise Linux** | Manage users, permissions, packages, and systemd services. Configure LVM storage, SELinux, and firewalld. Troubleshoot with journalctl and centralize logs with rsyslog. |
+I design infrastructure on Amazon Web Services (AWS) and Microsoft Azure. I also train engineering teams in AWS, Azure, DevOps, Azure DevOps, and Red Hat Enterprise Linux (RHEL).
+
+In my labs, a successful deployment is the halfway point. Learners test the running application, trace failures through logs and metrics, and verify that the right alert fires.
+
+## Technical skills
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="42" height="42" alt="AWS" title="AWS" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/azure/azure-original.svg" width="42" height="42" alt="Microsoft Azure" title="Microsoft Azure" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/azuredevops/azuredevops-original.svg" width="42" height="42" alt="Azure DevOps" title="Azure DevOps" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/redhat/redhat-original.svg" width="42" height="42" alt="Red Hat" title="Red Hat" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/terraform/terraform-original.svg" width="42" height="42" alt="Terraform" title="Terraform" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/ansible/ansible-original.svg" width="42" height="42" alt="Ansible" title="Ansible" />
+<br />
+<img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/kubernetes/kubernetes-original.svg" width="42" height="42" alt="Kubernetes" title="Kubernetes" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/jenkins/jenkins-original.svg" width="42" height="42" alt="Jenkins" title="Jenkins" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/githubactions/githubactions-original.svg" width="42" height="42" alt="GitHub Actions" title="GitHub Actions" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/prometheus/prometheus-original.svg" width="42" height="42" alt="Prometheus" title="Prometheus" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/grafana/grafana-original.svg" width="42" height="42" alt="Grafana" title="Grafana" />
+</p>
+
+- **AWS architecture** — VPC networking, IAM roles, EC2, S3, Elastic Load Balancing, Auto Scaling, Lambda, ECS, Fargate, and Amazon Elastic Kubernetes Service (EKS).
+- **Microsoft Azure** — Virtual Networks, Microsoft Entra ID, role-based access control (RBAC), private endpoints, Azure Kubernetes Service (AKS), Azure Monitor, and Kusto Query Language (KQL).
+- **DevOps and automation** — Infrastructure as Code (IaC) with Terraform, Bicep, and AWS CloudFormation. Configuration management with Ansible. Container orchestration with Docker, Kubernetes, and Helm.
+- **Azure DevOps** — Azure Boards, Azure Repos, Azure Pipelines, Azure Artifacts, multistage YAML pipelines, agent pools, templates, and deployment approvals.
+- **RHEL administration** — Bash scripting, systemd, LVM, SELinux, firewalld, journalctl, and centralized logging with rsyslog.
+- **Continuous integration and continuous delivery (CI/CD)** — GitHub Actions, Jenkins, Maven, JUnit, SonarQube, and JaCoCo.
+- **Observability** — Prometheus metrics, Grafana dashboards, and Alertmanager notifications.
 
 ## Featured projects
 
+### How the Azure deployment works
+
+In the [AKS web app project](https://github.com/atulkamble/terraform-aks-webapp-deployment), Terraform provisions the infrastructure. Azure Pipelines builds and publishes the NGINX image, then deploys the application to AKS.
+
+```mermaid
+flowchart LR
+  T[Terraform] -->|Provisions| R[Azure Container Registry]
+  T -->|Provisions| K[AKS cluster]
+  P[Azure Pipelines] -->|Pushes image| R
+  P -->|Deploys workload| K
+  K -->|Pulls image| R
+```
+
+### More hands-on projects
+
 | Project | What you’ll practice |
 | --- | --- |
-| [Azure Kubernetes Service](https://github.com/atulkamble/terraform-aks-webapp-deployment) | Provision AKS with Terraform, push an NGINX image to Azure Container Registry, and deploy with Azure Pipelines. |
 | [Amazon EKS](https://github.com/atulkamble/github-actions-project) | Run an inventory app locally with Docker, deploy it to EKS, and explore GitHub Actions authentication with AWS OIDC. |
 | [CloudOps dashboard](https://github.com/atulkamble/cloudops-dashboard) | Run NGINX, Flask, and MySQL with Docker Compose, then explore the ECS Fargate deployment templates. |
 | [AWS web servers](https://github.com/atulkamble/ansible-terraform-webservers) | Provision EC2 instances with Terraform and configure separate Apache and NGINX host groups with Ansible. |
@@ -55,7 +58,7 @@ I design cloud infrastructure on AWS and Microsoft Azure. In my training labs, t
 
 [Browse all repositories](https://github.com/atulkamble?tab=repositories)
 
-## Hands-on Jenkins labs
+## Jenkins learning path
 
 [Set up your Linux build agent](https://github.com/atulkamble/jenkins-pipeline-examples), then follow the labs in order or jump to a topic.
 
@@ -65,18 +68,19 @@ I design cloud infrastructure on AWS and Microsoft Azure. In my training labs, t
 4. [SonarQube](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/04-sonarqube/README.md) — Review JaCoCo coverage and check the quality gate.
 5. [Monitoring and alerts](https://github.com/atulkamble/jenkins-pipeline-examples/blob/main/labs/05-observability/README.md) — Check Prometheus and Grafana, then trigger an alert and verify it reaches Alertmanager.
 
-## Credentials
+## Certifications and badges
 
 - **Trainer** — Microsoft Certified Trainer (MCT)
-- **Microsoft Expert** — Azure Solutions Architect Expert, DevOps Engineer Expert
-- **Microsoft Associate** — Azure Administrator Associate, Azure AI Engineer Associate
+- **Microsoft Certified** — Azure Solutions Architect Expert · DevOps Engineer Expert
+- **Microsoft Certified** — Azure Administrator Associate, Azure AI Engineer Associate
 - **Microsoft Fundamentals** — Azure (AZ-900), Azure AI (AI-900), Azure Data (DP-900), Security, Compliance, and Identity (SC-900)
 - **AWS** — AWS Certified Solutions Architect – Associate
 - **Badge** — GitHub Copilot Proficient
 
 ## Education
 
-M.Tech in Information Technology · MBA in Information Technology Management
+- Master of Technology (M.Tech) in Information Technology
+- Master of Business Administration (MBA) in Information Technology Management
 
 ## Training and consulting
 
